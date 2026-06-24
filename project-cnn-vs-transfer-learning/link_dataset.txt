@@ -1,9 +1,0 @@
-Dataset yang digunakan:
-
-1. CIFAR-10
-Digunakan untuk eksperimen CNN from scratch.
-Sumber: https://www.cs.toronto.edu/~kriz/cifar.html
-
-2. Cats vs Dogs
-Digunakan untuk eksperimen transfer learning.
-Sumber: https://www.tensorflow.org/datasets/catalog/cats_vs_dogs

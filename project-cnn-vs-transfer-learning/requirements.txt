@@ -1,6 +1,0 @@
-tensorflow
-tensorflow-datasets
-numpy
-pandas
-matplotlib
-scikit-learn
